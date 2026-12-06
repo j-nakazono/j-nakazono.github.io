@@ -1329,8 +1329,7 @@
         "doi": "10.1029/2024ja033490"
       },
       "flags": {
-        "refereed": true,
-        "open_access": true
+        "refereed": true
       }
     },
     {
@@ -2158,8 +2157,7 @@
         "doi": "10.1029/2022je007589"
       },
       "flags": {
-        "refereed": true,
-        "open_access": true
+        "refereed": true
       }
     },
     {
@@ -2680,5 +2678,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "2336062f77c8"
+  "digest": "799cab0ed2a3"
 }
