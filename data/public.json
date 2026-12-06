@@ -274,6 +274,9 @@
       "venue": {
         "en": "Geophysical Research Letters"
       },
+      "publisher": {
+        "en": "American Geophysical Union (AGU)"
+      },
       "volume": "53",
       "issue": "21",
       "pages": "e2026GL125862",
@@ -442,12 +445,21 @@
       "venue": {
         "en": "XXXVIth URSI General Assembly and Scientific Symposium (URSI GASS 2026)"
       },
+      "publisher": {
+        "en": "URSI – International Union of Radio Science"
+      },
       "abstract": {
         "en": "Conference abstract. Abstract ID: 521. Session: H05."
       },
       "roles": [
         "lead"
-      ]
+      ],
+      "identifiers": {
+        "doi": "10.46620/ursigass26/gtxr8329"
+      },
+      "flags": {
+        "open_access": true
+      }
     },
     {
       "id": "pres-2026-06ae",
@@ -1061,6 +1073,12 @@
       "venue": {
         "en": "Journal of Geophysical Research: Space Physics"
       },
+      "publisher": {
+        "en": "American Geophysical Union (AGU)"
+      },
+      "volume": "130",
+      "issue": "10",
+      "pages": "e2025JA034302",
       "abstract": {
         "en": "<jats:title>Abstract</jats:title><jats:p>We use Particle‐In‐Cell (PIC) simulations to investigate the charging characteristics inside deep cavities on the lunar surface under the solar wind plasma conditions. Specifically, we systematically study the dependence of the cavity bottom potential on plasma flow velocity and cavity aspect ratio. In light of prior results indicating that the charging characteristics are predominantly determined by the cavity aspect ratio, the present analysis employs a rectangular shape for the cavity with a width smaller than the local Debye length. Three flow regimes are then defined according to the ordering among the bulk flow velocity () and the ion thermal velocity () and the electron thermal velocity (); low (), medium (), and high (). Accordingly, the charging characteristics differ across the regimes. In the low‐flow velocity regime, the influx of electrons dominates over the influx of ions, resulting in the development of a negative potential at the bottom. In the medium‐flow velocity regime, most electrons are lost to the side walls, while ions tend to reach the bottom. This results in the development of a positive potential at the cavity bottom. In the high‐flow velocity regime, the influx of ions saturates while the influx of electrons becomes comparable to that of ions, resulting in the bottom potential converging to zero. These results provide significant insight into the electrostatic environment related to the complex morphology of the lunar surface, formed as a result of interactions with the space plasma.</jats:p>"
       },
@@ -1325,6 +1343,12 @@
       "venue": {
         "en": "Journal of Geophysical Research: Space Physics"
       },
+      "publisher": {
+        "en": "American Geophysical Union (AGU)"
+      },
+      "volume": "130",
+      "issue": "2",
+      "pages": "e2024JA033490",
       "urls": [
         "https://doi.org/10.1029/2024JA033490",
         "https://essopenarchive.org/doi/full/10.22541/essoar.173204152.24720020/v1"
@@ -1883,6 +1907,7 @@
     {
       "id": "misc-2023-lunar-plasma-electrostatic-environment-9f67",
       "kind": "misc",
+      "subtype": "conference_abstract",
       "status": "published",
       "title": {
         "en": "Lunar plasma and electrostatic environment: numerical approach and its future prospects"
@@ -1894,11 +1919,20 @@
         ]
       },
       "date": "2023-05-15",
+      "venue": {
+        "en": "EGU General Assembly Conference Abstracts"
+      },
+      "publisher": {
+        "en": "Copernicus GmbH"
+      },
       "urls": [
         "https://doi.org/10.5194/egusphere-egu23-16681"
       ],
       "identifiers": {
         "doi": "10.5194/egusphere-egu23-16681"
+      },
+      "flags": {
+        "open_access": true
       }
     },
     {
@@ -2153,6 +2187,12 @@
       "venue": {
         "en": "Journal of Geophysical Research: Planets"
       },
+      "publisher": {
+        "en": "American Geophysical Union (AGU)"
+      },
+      "volume": "128",
+      "issue": "2",
+      "pages": "e2022JE007589",
       "urls": [
         "https://doi.org/10.1029/2022JE007589",
         "https://essopenarchive.org/doi/full/10.1002/essoar.10512644.1"
@@ -2686,5 +2726,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "dd8c97233798"
+  "digest": "fa14fcb11894"
 }

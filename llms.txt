@@ -40,14 +40,14 @@ More: https://j-nakazono.github.io/research.html#theme-lunar-cavity-charging
 ## Publications
 
 - Y. Miyake, J. Nakazono. Plasma and Electric Environment Within Lunar Pits and Caves Exposed to the Solar Wind. Geophysical Research Letters, 53(21), e2026GL125862, 2026. https://doi.org/10.1029/2026gl125862
-- J. Nakazono, Y. Miyake, W. J. Miloch. Electrostatic Charging of Lunar Cavities Governed by the Flow‐to‐Thermal Speed Ratio: 3D PIC Simulations and a Free‐Fall Model. Journal of Geophysical Research: Space Physics, 2025. https://doi.org/10.1029/2025ja034302
-- J. Nakazono, Y. Miyake. Size‐Dependent Surface Charging of Lunar Cavities Exposed to the Solar Wind. Journal of Geophysical Research: Space Physics, 2025. https://doi.org/10.1029/2024ja033490
-- Jin Nakazono, Yohei Miyake. Unconventional Surface Charging within Deep Cavities on Airless Planetary Bodies: Particle-in-Cell Plasma Simulations. Journal of Geophysical Research: Planets, 2022. https://doi.org/10.1029/2022je007589
+- J. Nakazono, Y. Miyake, W. J. Miloch. Electrostatic Charging of Lunar Cavities Governed by the Flow‐to‐Thermal Speed Ratio: 3D PIC Simulations and a Free‐Fall Model. Journal of Geophysical Research: Space Physics, 130(10), e2025JA034302, 2025. https://doi.org/10.1029/2025ja034302
+- J. Nakazono, Y. Miyake. Size‐Dependent Surface Charging of Lunar Cavities Exposed to the Solar Wind. Journal of Geophysical Research: Space Physics, 130(2), e2024JA033490, 2025. https://doi.org/10.1029/2024ja033490
+- Jin Nakazono, Yohei Miyake. Unconventional Surface Charging within Deep Cavities on Airless Planetary Bodies: Particle-in-Cell Plasma Simulations. Journal of Geophysical Research: Planets, 128(2), e2022JE007589, 2022. https://doi.org/10.1029/2022je007589
 - Y. Miyake, J. Nakazono, Y. Miyoshi, Y. Harada, M. N. Nishino, S. Kurita, S. Kasahara, H. Usui, A. Nagamatsu, S. Nakamura. Micro-scale Electrostatic Structures formed on the Rough Surfaces of the Moon. arXiv:physics, 2410.05913, 2024. https://doi.org/10.48550/arxiv.2410.05913
-- Jin Nakazono, Wojciech J. Miloch. Ion-Driven Positive Charging in Sub-Debye-Scale Confined Gaps Between Densely Packed Spheres. XXXVIth URSI General Assembly and Scientific Symposium (URSI GASS 2026), 2026.
+- Jin Nakazono, Wojciech J. Miloch. Ion-Driven Positive Charging in Sub-Debye-Scale Confined Gaps Between Densely Packed Spheres. XXXVIth URSI General Assembly and Scientific Symposium (URSI GASS 2026), 2026. https://doi.org/10.46620/ursigass26/gtxr8329
 - 宮城紀花, 中園仁, 早稲田卓, 三宅洋平. 月面に設置された人工構造物の帯電特性に関するプラズマ粒子シミュレーション評価. 第67回「宇宙科学技術連合講演会」講演論文集, JSASS-2023, 2024.
 - 三宅洋平, 臼井英之, 原田裕己, 西野真木, DESAI Ravindra, ZHANG Zeqi, 中園仁, 釜江祥史, 寺田大樹, 宮城紀花, 早稲田卓, 川村峻介, 酒谷龍生, 田中唯逸. Particle Simulations on Space Plasma Interactions with Solar System Small Bodies. 京都大学電波科学計算機実験共同利用研究成果報告書(Web), 2023, 2024.
-- Yohei Miyake, Jin Nakazono. Lunar plasma and electrostatic environment: numerical approach and its future prospects. 2023. https://doi.org/10.5194/egusphere-egu23-16681
+- Yohei Miyake, Jin Nakazono. Lunar plasma and electrostatic environment: numerical approach and its future prospects. EGU General Assembly Conference Abstracts, 2023. https://doi.org/10.5194/egusphere-egu23-16681
 - 三宅洋平, 臼井英之, 西野真木, 寺田直樹, 田邊正樹, DESAI Ravindra, ZHANG Zeqi, 高木淳也, 中園仁, 早稲田卓, 釜江祥史, 寺田大樹. Particle Simulations on Space Plasma Interactions with Solar System Small Bodies. 京都大学電波科学計算機実験共同利用研究成果報告書(Web), 2022, 2023.
 - 三宅洋平, 中園仁, 早稲田卓, 宮城紀花. Current Status and Prospects of Lunar Surface Charging Environment Research for Future Exploration. 宇宙科学技術連合講演会講演集(CD-ROM), 67th, 2023.
 - 三宅洋平, 臼井英之, 小嶋浩嗣, 西野真木, 寺田直樹, 岡村美穂, 中澤和也, 室賀健太, 高木淳也, 中園仁, 田邊正樹. Particle Simulations on Space Plasma Interactions with Solar System Small Bodies. 京都大学電波科学計算機実験共同利用研究成果報告書(Web), 2021, 2022.
