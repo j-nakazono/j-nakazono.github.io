@@ -23,7 +23,20 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://j-nakazono.github.io/ja/", "inLanguage": "ja", "dateModified": "2026-12-06", "mainEntity": {"@type": "Person", "@id": "https://j-nakazono.github.io/#person", "name": "中園 仁", "alternateName": ["Jin NAKAZONO"], "jobTitle": "助教", "affiliation": {"@type": "Organization", "name": "神戸大学", "department": {"@type": "Organization", "name": "大学院法学研究科"}}, "url": "https://j-nakazono.github.io/", "description": "神戸大学大学院法学研究科 助教。専門は宇宙プラズマ物理学です。太陽風プラズマや太陽紫外線にさらされる月面がどのように帯電するかを、プラズマ粒子シミュレーション（PIC法）で研究しています。とくに、縦孔や溶岩チューブなど月面の凹んだ地形、レゴリス表面の微細な凹凸、月面に設置する人工構造物の帯電に注目しています。これらを通じて、将来の月面探査や有人活動に向けた静電環境の予測に取り組んでいます。最近は、観測データと数値モデルを組み合わせた解析や、機械学習による帯電構造の解明も進めています。", "knowsAbout": ["宇宙惑星科学", "宇宙プラズマ", "太陽風相互作用", "プラズマ物理", "粒子シミュレーション", "数値計算", "月面帯電"], "sameAs": ["https://orcid.org/0000-0003-3995-1682", "https://researchmap.jp/j-nakazono", "https://scholar.google.com/citations?user=1CvVnPsAAAAJ", "https://github.com/Nkzono99", "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202501017794903673"]}}</script>
 
 <link rel="icon" href="../favicon.ico" sizes="32x32">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" id="favicon-svg">
+<script>
+(function () {
+  var dark = window.matchMedia("(prefers-color-scheme: dark)");
+  var light = "../favicon-light.svg";
+  function update() {
+    var link = document.getElementById("favicon-svg"), next = link.cloneNode();
+    next.href = dark.matches ? "../favicon-dark.svg" : light;
+    link.replaceWith(next);
+  }
+  update();
+  dark.addEventListener("change", update);
+})();
+</script>
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 </head>

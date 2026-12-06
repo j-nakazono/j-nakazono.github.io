@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Lunar Plasma">
+  <path class="moon" d="M39 12 A21 21 0 1 0 43 50 A22 22 0 0 1 39 12Z" fill="#172B42"/>
+  <path class="orbit" d="M43 14 Q58 24 48 43" fill="none" stroke="#007C99" stroke-width="2.8" stroke-linecap="round"/>
+  <circle class="particle" cx="52" cy="25" r="4" fill="#007C99"/>
+</svg>

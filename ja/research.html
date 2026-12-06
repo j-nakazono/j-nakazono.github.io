@@ -22,7 +22,20 @@
 <link rel="alternate" type="application/atom+xml" title="お知らせ" href="../news.xml">
 
 <link rel="icon" href="../favicon.ico" sizes="32x32">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" id="favicon-svg">
+<script>
+(function () {
+  var dark = window.matchMedia("(prefers-color-scheme: dark)");
+  var light = "../favicon-light.svg";
+  function update() {
+    var link = document.getElementById("favicon-svg"), next = link.cloneNode();
+    next.href = dark.matches ? "../favicon-dark.svg" : light;
+    link.replaceWith(next);
+  }
+  update();
+  dark.addEventListener("change", update);
+})();
+</script>
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 </head>
