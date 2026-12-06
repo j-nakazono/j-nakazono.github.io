@@ -572,6 +572,9 @@
         "en": "paperops"
       },
       "date": "2026-04-12",
+      "abstract": {
+        "en": "Write a research paper with an AI agent: from claim design to figures, manuscript and PDF, with the author's edits kept as style rules for the next draft"
+      },
       "urls": [
         "https://github.com/Nkzono99/paperops"
       ],
@@ -2674,5 +2677,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "deb6375a8f7e"
+  "digest": "223f72b4a461"
 }
