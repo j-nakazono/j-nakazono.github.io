@@ -94,6 +94,9 @@
         "en": "tribocharging-fortran"
       },
       "date": "2026-12-03",
+      "abstract": {
+        "en": "Fortran 2008 library of published triboelectric (contact) charging models for insulating grains such as lunar regolith: donor–acceptor, condenser, trapped-electron reservoir, mosaic and stochastic scaling. Usable from DEM, BEM and particle-tracking codes such as GRAIN."
+      },
       "urls": [
         "https://github.com/Nkzono99/tribocharging-fortran"
       ],
@@ -2677,5 +2680,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "223f72b4a461"
+  "digest": "2336062f77c8"
 }
