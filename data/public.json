@@ -46,14 +46,67 @@
       {
         "label": "orcid",
         "url": "https://orcid.org/0000-0003-3995-1682"
+      },
+      {
+        "label": "url",
+        "url": "https://j-nakazono.github.io/ja/"
+      },
+      {
+        "label": "url_en",
+        "url": "https://j-nakazono.github.io/"
       }
     ],
     "identifiers": {
       "orcid": "0000-0003-3995-1682",
       "researchmap": "j-nakazono"
+    },
+    "contact": {
+      "email": "nakazono.jin@port.kobe-u.ac.jp"
     }
   },
   "records": [
+    {
+      "id": "sw-2026-profileops-5788",
+      "kind": "software",
+      "title": {
+        "en": "profileops"
+      },
+      "date": "2026-12-06",
+      "abstract": {
+        "en": "Researcher profile registry: reconcile researchmap / ORCID / Crossref / OpenAlex / GitHub and publish a personal site, CV and sync files"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/profileops"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/profileops"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "Python"
+      }
+    },
+    {
+      "id": "sw-2026-obsops-2262",
+      "kind": "software",
+      "title": {
+        "en": "obsops"
+      },
+      "date": "2026-12-02",
+      "abstract": {
+        "en": "Project harness for satellite observation data analysis with AI agents"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/obsops"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/obsops"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "Python"
+      }
+    },
     {
       "id": "pres-2026-three-stage-formation-spacecraft-3cff",
       "kind": "presentation",
@@ -105,6 +158,29 @@
       },
       "extra": {
         "presentation_type": "poster_presentation"
+      }
+    },
+    {
+      "id": "sw-2026-grain-be42",
+      "kind": "software",
+      "title": {
+        "en": "GRAIN"
+      },
+      "date": "2026-11-09",
+      "abstract": {
+        "en": "GRAIN — Granular Regolith Assembly and Interaction Numerics. 3D DEM for regolith grain packings."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/GRAIN"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/GRAIN"
+      },
+      "extra": {
+        "order": 3,
+        "license": "MPL-2.0",
+        "language": "Fortran",
+        "latest_release": "v0.4.1"
       }
     },
     {
@@ -306,6 +382,29 @@
       }
     },
     {
+      "id": "sw-2026-sopran-93eb",
+      "kind": "software",
+      "title": {
+        "en": "sopran"
+      },
+      "date": "2026-07-02",
+      "abstract": {
+        "en": "Satellite Observation Package for Retrieval, Analysis, and Navigation"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/sopran",
+        "https://nkzono99.github.io/sopran/"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/sopran"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "Python",
+        "homepage": "https://nkzono99.github.io/sopran/"
+      }
+    },
+    {
       "id": "pres-2026-topography-driven-positive-charging-c8ca",
       "kind": "presentation",
       "subtype": "invited",
@@ -359,6 +458,28 @@
       }
     },
     {
+      "id": "sw-2026-ohhelp2-f5c2",
+      "kind": "software",
+      "title": {
+        "en": "ohhelp2"
+      },
+      "date": "2026-05-22",
+      "abstract": {
+        "en": "Independent OhHelp v2 line for MPI particle-in-cell load balancing"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/ohhelp2"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/ohhelp2"
+      },
+      "extra": {
+        "order": 8,
+        "language": "C",
+        "latest_release": "v2.3.7"
+      }
+    },
+    {
       "id": "grant-2026-c98b",
       "kind": "grant",
       "status": "active",
@@ -386,6 +507,75 @@
           "ja": "名古屋大学宇宙地球環境研究所"
         },
         "role": "principal_investigator"
+      }
+    },
+    {
+      "id": "sw-2026-runops-e8ca",
+      "kind": "software",
+      "title": {
+        "en": "runops"
+      },
+      "date": "2026-03-27",
+      "abstract": {
+        "en": "A run management CLI for Slurm-based HPC simulations, supporting parameter surveys, provenance tracking, multi-simulator adapters, and run-centric analysis workflows."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/runops"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/runops"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "Python",
+        "latest_release": "v2.11.0"
+      }
+    },
+    {
+      "id": "sw-2026-ewald2p-recip-f9c3",
+      "kind": "software",
+      "title": {
+        "en": "ewald2p-recip"
+      },
+      "date": "2026-03-18",
+      "abstract": {
+        "en": "Fortran library for the reciprocal-space part of the neutral 2-periodic Ewald sum for Coulomb point charges."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/ewald2p-recip"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/ewald2p-recip"
+      },
+      "extra": {
+        "order": 10,
+        "license": "MIT",
+        "language": "Fortran"
+      }
+    },
+    {
+      "id": "sw-2026-sheath-model-085a",
+      "kind": "software",
+      "title": {
+        "en": "sheath-model"
+      },
+      "date": "2026-03-17",
+      "abstract": {
+        "en": "Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/sheath-model",
+        "https://nkzono99.github.io/sheath-model/"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/sheath-model"
+      },
+      "extra": {
+        "order": 4,
+        "license": "MIT",
+        "language": "Fortran",
+        "homepage": "https://nkzono99.github.io/sheath-model/",
+        "latest_release": "v0.3.4"
       }
     },
     {
@@ -475,6 +665,31 @@
       },
       "extra": {
         "presentation_type": "oral_presentation"
+      }
+    },
+    {
+      "id": "sw-2026-beach-0870",
+      "kind": "software",
+      "title": {
+        "en": "BEACH"
+      },
+      "date": "2026-03-03",
+      "abstract": {
+        "en": "BEACH (BEM + Accumulated CHarge): a Fortran-based surface-charging and test-particle simulator with Python post-processing tools."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/BEACH",
+        "https://nkzono99.github.io/BEACH/"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/BEACH"
+      },
+      "extra": {
+        "order": 2,
+        "license": "Apache-2.0",
+        "language": "Fortran",
+        "homepage": "https://nkzono99.github.io/BEACH/",
+        "latest_release": "v4.4.0"
       }
     },
     {
@@ -958,6 +1173,28 @@
       }
     },
     {
+      "id": "sw-2025-secondary-electron-model-d9b5",
+      "kind": "software",
+      "title": {
+        "en": "Secondary-Electron-Model"
+      },
+      "date": "2025-02-19",
+      "abstract": {
+        "en": "Secondary Electron Model"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/Secondary-Electron-Model"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/Secondary-Electron-Model"
+      },
+      "extra": {
+        "order": 7,
+        "license": "Apache-2.0",
+        "language": "Fortran"
+      }
+    },
+    {
       "id": "pub-2025-size-dependent-surface-charging-f3bb",
       "kind": "publication",
       "subtype": "journal_article",
@@ -976,7 +1213,8 @@
         "en": "Journal of Geophysical Research: Space Physics"
       },
       "urls": [
-        "https://doi.org/10.1029/2024JA033490"
+        "https://doi.org/10.1029/2024JA033490",
+        "https://essopenarchive.org/doi/full/10.22541/essoar.173204152.24720020/v1"
       ],
       "roles": [
         "lead"
@@ -985,7 +1223,8 @@
         "doi": "10.1029/2024ja033490"
       },
       "flags": {
-        "refereed": true
+        "refereed": true,
+        "open_access": true
       }
     },
     {
@@ -1201,6 +1440,29 @@
       },
       "extra": {
         "presentation_type": "oral_presentation"
+      }
+    },
+    {
+      "id": "sw-2024-vdist-solver-fortran-312c",
+      "kind": "software",
+      "title": {
+        "en": "vdist-solver-fortran"
+      },
+      "date": "2024-05-08",
+      "abstract": {
+        "en": "Velocity distribution solver for python written in Fortran"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/vdist-solver-fortran"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/vdist-solver-fortran"
+      },
+      "extra": {
+        "order": 5,
+        "license": "Apache-2.0",
+        "language": "Fortran",
+        "latest_release": "v1.9.0"
       }
     },
     {
@@ -1781,7 +2043,8 @@
         "en": "Journal of Geophysical Research: Planets"
       },
       "urls": [
-        "https://doi.org/10.1029/2022JE007589"
+        "https://doi.org/10.1029/2022JE007589",
+        "https://essopenarchive.org/doi/full/10.1002/essoar.10512644.1"
       ],
       "roles": [
         "lead"
@@ -1790,7 +2053,8 @@
         "doi": "10.1029/2022je007589"
       },
       "flags": {
-        "refereed": true
+        "refereed": true,
+        "open_access": true
       }
     },
     {
@@ -1928,6 +2192,29 @@
       ]
     },
     {
+      "id": "sw-2021-finbound-f8e2",
+      "kind": "software",
+      "title": {
+        "en": "finbound"
+      },
+      "date": "2021-12-31",
+      "abstract": {
+        "en": "Internal boundary processing library for Fortran."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/finbound"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/finbound"
+      },
+      "extra": {
+        "order": 9,
+        "license": "MIT",
+        "language": "Fortran",
+        "latest_release": "v0.7.1"
+      }
+    },
+    {
       "id": "pres-2021-f4e0",
       "kind": "presentation",
       "subtype": "oral",
@@ -1948,6 +2235,29 @@
       },
       "extra": {
         "presentation_type": "oral_presentation"
+      }
+    },
+    {
+      "id": "sw-2021-vdist-solver-bce9",
+      "kind": "software",
+      "title": {
+        "en": "vdist-solver"
+      },
+      "date": "2021-06-04",
+      "abstract": {
+        "en": "Velocity distribution function solver using Liouville's theorem"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/vdist-solver"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/vdist-solver"
+      },
+      "extra": {
+        "order": 5,
+        "license": "MIT",
+        "language": "Python",
+        "latest_release": "v1.1.3"
       }
     },
     {
@@ -2051,6 +2361,54 @@
       ]
     },
     {
+      "id": "sw-2020-emout-a4e5",
+      "kind": "software",
+      "title": {
+        "en": "emout"
+      },
+      "date": "2020-10-12",
+      "abstract": {
+        "en": "A Python library for loading, analyzing, and visualizing EMSES simulation output files."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/emout",
+        "https://nkzono99.github.io/emout/"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/emout"
+      },
+      "extra": {
+        "order": 1,
+        "license": "MIT",
+        "language": "Python",
+        "homepage": "https://nkzono99.github.io/emout/",
+        "latest_release": "v2.23.1"
+      }
+    },
+    {
+      "id": "sw-2020-emses-inp-generator-ab31",
+      "kind": "software",
+      "title": {
+        "en": "emses_inp_generator"
+      },
+      "date": "2020-10-02",
+      "abstract": {
+        "en": "EMSESに用いるパラメータファイル「plasma.inp」の自動生成ツール"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/emses_inp_generator"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/emses_inp_generator"
+      },
+      "extra": {
+        "order": 11,
+        "license": "MIT",
+        "language": "Python",
+        "latest_release": "v1.5.0"
+      }
+    },
+    {
       "id": "edu-2017-kobe-university-c254",
       "kind": "education",
       "title": {
@@ -2069,6 +2427,88 @@
           "ja": "情報知能工学科"
         }
       }
+    },
+    {
+      "id": "theme-lunar-pits-caves",
+      "kind": "theme",
+      "title": {
+        "en": "Plasma and electrostatic environment of lunar pits and caves",
+        "ja": "月の縦孔・溶岩チューブのプラズマ・静電環境"
+      },
+      "abstract": {
+        "en": "Lunar pits and the lava tubes beneath them are candidate sites for future exploration and habitation, because they are shielded from radiation, micrometeoroids and extreme temperatures. Using three-dimensional particle-in-cell simulations, we model how solar-wind plasma and solar ultraviolet light reach the pit floor and the cave interior, and how the surfaces charge as the solar zenith angle changes. The results show strong potential differences between sunlit and shadowed walls and a distinct electric environment inside the cave.",
+        "ja": "月の縦孔と、その下に広がる溶岩チューブは、放射線・微小隕石・激しい温度変化から守られた場所として、将来の探査・拠点の候補になっています。三次元プラズマ粒子シミュレーションにより、太陽風プラズマと太陽紫外線が縦孔の底や洞窟内部にどのように届き、太陽天頂角に応じて表面がどう帯電するかを調べています。日照面と影の壁面の間に大きな電位差が生じることや、洞窟内部に特有の電場環境が形成されることを明らかにしました。"
+      },
+      "extra": {
+        "image": "research/lunar-pits-caves.jpg",
+        "image_alt": {
+          "en": "Simulated surface potential of a lunar pit and the cave beneath it for solar zenith angles of 15, 30, 45 and 60 degrees",
+          "ja": "太陽天頂角15°・30°・45°・60°における縦孔と洞窟の表面電位のシミュレーション結果"
+        },
+        "credit": {
+          "en": "Adapted (cropped) from Miyake & Nakazono (2026), Geophys. Res. Lett., 53(21), e2026GL125862, Fig. 1(c–f).",
+          "ja": "Miyake & Nakazono (2026), Geophys. Res. Lett., 53(21), e2026GL125862, Fig. 1(c–f) を切り出して掲載"
+        },
+        "credit_url": "https://doi.org/10.1029/2026GL125862",
+        "license": "CC BY 4.0",
+        "order": 1,
+        "featured": true,
+        "summary": {
+          "en": "Surface potential of a 50 m-wide, 30 m-deep pit and the cave below it, as the solar zenith angle changes.",
+          "ja": "直径50 m・深さ30 mの縦孔とその下の洞窟について、太陽天頂角に応じた表面電位の変化をシミュレーションで調べています。"
+        }
+      },
+      "relations": [
+        {
+          "type": "related",
+          "id": "pub-2026-plasma-electric-environment-within-c956"
+        }
+      ]
+    },
+    {
+      "id": "theme-lunar-cavity-charging",
+      "kind": "theme",
+      "title": {
+        "en": "Electrostatic charging of lunar cavities",
+        "ja": "月面の凹地形の帯電"
+      },
+      "abstract": {
+        "en": "Craters, pits and small-scale roughness of the regolith create shadowed cavities where the balance between photoelectrons and solar-wind ions and electrons breaks down. We study how the charging of such cavities depends on their size and on the ratio of the solar-wind flow speed to the electron thermal speed, using particle-in-cell simulations with systematic parameter scans. This clarifies when strong local electric fields can appear, which matters for dust transport and for equipment operated on the Moon.",
+        "ja": "クレーター、縦孔、レゴリス表面の微細な凹凸は影の凹地を作り、光電子と太陽風のイオン・電子のつり合いを崩します。こうした凹地の帯電が、凹地の大きさや、太陽風の流速と電子の熱速度の比によってどう変わるかを、パラメータを系統的に変えたプラズマ粒子シミュレーションで調べています。これにより、どのような条件で局所的に強い電場が生じるかを明らかにします。これはダストの輸送や、月面で使う機器の運用に関わります。"
+      },
+      "extra": {
+        "image": "research/lunar-cavity-charging.jpg",
+        "image_alt": {
+          "en": "Simulation setup of a rectangular lunar cavity and the resulting surface potential distribution",
+          "ja": "矩形の月面凹地のシミュレーション設定と、得られた表面電位分布"
+        },
+        "credit": {
+          "en": "Adapted (cropped) from Nakazono, Miyake & Miloch (2025), J. Geophys. Res. Space Physics, 130(10), e2025JA034302, Fig. 1(a, b).",
+          "ja": "Nakazono, Miyake & Miloch (2025), J. Geophys. Res. Space Physics, 130(10), e2025JA034302, Fig. 1(a, b) を切り出して掲載"
+        },
+        "credit_url": "https://doi.org/10.1029/2025JA034302",
+        "license": "CC BY 4.0",
+        "order": 2,
+        "featured": true,
+        "summary": {
+          "en": "How the size of a cavity and the solar-wind flow-to-thermal speed ratio control its charging.",
+          "ja": "凹地の大きさと、太陽風の流速／熱速度比が、帯電をどう左右するかを調べています。"
+        }
+      },
+      "relations": [
+        {
+          "type": "related",
+          "id": "pub-2025-electrostatic-charging-lunar-cavities-82f6"
+        },
+        {
+          "type": "related",
+          "id": "pub-2025-size-dependent-surface-charging-f3bb"
+        },
+        {
+          "type": "related",
+          "id": "pub-2022-unconventional-surface-charging-within-dedb"
+        }
+      ]
     },
     {
       "id": "memb-nd-society-geomagnetism-earth-planetary-ef52",
@@ -2161,5 +2601,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "d7251cca11fb"
+  "digest": "4f040e3aaea9"
 }
