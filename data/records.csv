@@ -1,10 +1,14 @@
 id,kind,subtype,status,date,title_en,title_ja,authors_en,authors_ja,venue_en,venue_ja,volume,issue,pages,doi,arxiv,refereed,invited,url
 sw-2026-profileops-5788,software,,,2026-12-06,profileops,,,,,,,,,,,,,https://github.com/Nkzono99/profileops
+sw-2026-tribocharging-fortran-60c4,software,,,2026-12-03,tribocharging-fortran,,,,,,,,,,,,,https://github.com/Nkzono99/tribocharging-fortran
 sw-2026-obsops-2262,software,,,2026-12-02,obsops,,,,,,,,,,,,,https://github.com/Nkzono99/obsops
+sw-2026-unwrite-e548,software,,,2026-11-25,unwrite,,,,,,,,,,,,,https://github.com/Nkzono99/unwrite
 pres-2026-three-stage-formation-spacecraft-3cff,presentation,oral,done,2026-11-12,Three-Stage Formation of Spacecraft Dust-Impact Signals Revealed by EMSES Simulations,Three-Stage Formation of Spacecraft Dust-Impact Signals Revealed by EMSES Simulations,,林東潤; 栗田怜; 小嶋浩嗣; 中園仁; 三宅洋平; 臼井英之,,地球電磁気・地球惑星圏学会 2026年秋季年会,,,,,,,,
+sw-2026-hubops-c2e8,software,,,2026-11-10,hubops,,,,,,,,,,,,,https://github.com/Nkzono99/hubops
 pres-2026-922b,presentation,poster,done,2026-11-10,,局所地殻磁場を有する月永久影領域におけるプラズマ環境の粒子シミュレーション,,土田新大; 中園仁; 岩本昌倫; 三宅洋平,,地球電磁気・地球惑星圏学会 2026年秋季年会,,,,,,,,
 sw-2026-grain-be42,software,,,2026-11-09,GRAIN,,,,,,,,,,,,,https://github.com/Nkzono99/GRAIN
 pub-2026-plasma-electric-environment-within-c956,publication,journal_article,published,2026-11-06,Plasma and Electric Environment Within Lunar Pits and Caves Exposed to the Solar Wind,,Y. Miyake; J. Nakazono,,Geophysical Research Letters,,53,21,e2026GL125862,10.1029/2026gl125862,,1,,https://doi.org/10.1029/2026GL125862
+sw-2026-literature-graph-map-9b16,software,,,2026-09-18,literature-graph-map,,,,,,,,,,,,,https://github.com/Nkzono99/literature-graph-map
 pres-2026-anomalous-modes-lunar-surface-5ff2,presentation,oral,done,2026-09-08,Anomalous Modes of Lunar Surface Charging Anticipated by Numerical Analysis,Anomalous Modes of Lunar Surface Charging Anticipated by Numerical Analysis,Yohei Miyake; Jin Nakazono,Yohei Miyake; Jin Nakazono,Europlanet Science Congress (EPSC) 2026,Europlanet Science Congress (EPSC) 2026,,,,,,,,
 pres-2026-2806,presentation,poster,done,2026-08-27,,月面レゴリスの局所帯電による静電的駆動可能性,,中園 仁,,ISEE研究集会「シンポジウム-太陽地球環境研究の現状と未来」,,,,,,,,https://sites.google.com/view/sgepssnatsunogakkou-2026/研究発表
 pres-2026-ion-driven-positive-charging-40b0,presentation,oral,done,2026-08-20,Ion-Driven Positive Charging in Sub-Debye-Scale Confined Gaps Between Densely Packed Spheres,,Jin Nakazono; Wojciech J. Miloch,,XXXVIth URSI General Assembly and Scientific Symposium (URSI GASS 2026),,,,,,,,,
@@ -15,6 +19,7 @@ sw-2026-sopran-93eb,software,,,2026-07-02,sopran,,,,,,,,,,,,,https://github.com/
 pres-2026-topography-driven-positive-charging-c8ca,presentation,invited,done,2026-05-28,Topography-driven Positive Charging in Lunar Cavities and Pits and Its Implications for Exploration,,Jin Nakazono; Yohei Miyake,,JpGU-AGU Joint Meeting 2026,,,,,,,,1,
 pres-2026-98e2,presentation,poster,done,2026-05-26,,微小隕石衝突時の月面静電気環境の数値シミュレーション,,三宅洋平; 中園仁; 岩本昌倫; Wojciech J. Miloch; 臼井英之,,日本地球惑星科学連合2026年大会,,,,,,,,
 sw-2026-ohhelp2-f5c2,software,,,2026-05-22,ohhelp2,,,,,,,,,,,,,https://github.com/Nkzono99/ohhelp2
+sw-2026-paperops-5526,software,,,2026-04-12,paperops,,,,,,,,,,,,,https://github.com/Nkzono99/paperops
 grant-2026-c98b,grant,,active,2026-04,,機械学習を用いた観測データ統合解析による変動宇宙プラズマ環境下の月面帯電構造の解明,,中園 仁,,名古屋大学宇宙地球環境研究所,,,,,,,,
 sw-2026-runops-e8ca,software,,,2026-03-27,runops,,,,,,,,,,,,,https://github.com/Nkzono99/runops
 sw-2026-ewald2p-recip-f9c3,software,,,2026-03-18,ewald2p-recip,,,,,,,,,,,,,https://github.com/Nkzono99/ewald2p-recip
@@ -81,7 +86,6 @@ pres-2022-1e50,presentation,oral,done,2022,,表面形状に依存した月面帯
 misc-2022-particle-simulations-space-plasma-2615,misc,,published,2022,Particle Simulations on Space Plasma Interactions with Solar System Small Bodies,小型天体・宇宙プラズマ相互作用過程の大規模粒子シミュレーション,三宅洋平; 臼井英之; 小嶋浩嗣; 西野真木; 寺田直樹; 岡村美穂; 中澤和也; 室賀健太; 高木淳也; 中園仁; 田邊正樹,三宅洋平; 臼井英之; 小嶋浩嗣; 西野真木; 寺田直樹; 岡村美穂; 中澤和也; 室賀健太; 高木淳也; 中園仁; 田邊正樹,京都大学電波科学計算機実験共同利用研究成果報告書(Web),京都大学電波科学計算機実験共同利用研究成果報告書(Web),2021,,,,,,,https://jglobal.jst.go.jp/detail?JGLOBAL_ID=202402281413210560
 sw-2021-finbound-f8e2,software,,,2021-12-31,finbound,,,,,,,,,,,,,https://github.com/Nkzono99/finbound
 pres-2021-f4e0,presentation,oral,done,2021-11,,太陽風プラズマによる月面帯電現象の表面形状への依存性,,中園仁; 三宅洋平; 臼井英之,,地球電磁気・地球惑星圏学会第150回総会及び講演会,,,,,,,,
-sw-2021-vdist-solver-bce9,software,,,2021-06-04,vdist-solver,,,,,,,,,,,,,https://github.com/Nkzono99/vdist-solver
 pres-2021-4d03,presentation,oral,done,2021-06-04,,月面空洞の表面帯電特性に関するプラズマ粒子シミュレーション,,中園 仁; 三宅 洋平; 臼井 英之,,日本地球惑星科学連合2021年大会,,,,,,,,
 edu-2021-kobe-university-181d,education,,,2021-04,Kobe University,神戸大学,,,,,,,,,,,,
 pres-2021-surface-charging-processes-airless-eac4,presentation,invited,done,2021-02,The Surface Charging Processes of Airless Planetary Bodies,The Surface Charging Processes of Airless Planetary Bodies,,三宅洋平; 中園仁; 臼井英之,,第22回惑星圏研究会,,,,,,,1,

@@ -88,6 +88,25 @@
       }
     },
     {
+      "id": "sw-2026-tribocharging-fortran-60c4",
+      "kind": "software",
+      "title": {
+        "en": "tribocharging-fortran"
+      },
+      "date": "2026-12-03",
+      "urls": [
+        "https://github.com/Nkzono99/tribocharging-fortran"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/tribocharging-fortran"
+      },
+      "extra": {
+        "license": "MPL-2.0",
+        "language": "Fortran",
+        "latest_release": "v0.3.0"
+      }
+    },
+    {
       "id": "sw-2026-obsops-2262",
       "kind": "software",
       "title": {
@@ -106,6 +125,28 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python"
+      }
+    },
+    {
+      "id": "sw-2026-unwrite-e548",
+      "kind": "software",
+      "title": {
+        "en": "unwrite"
+      },
+      "date": "2026-11-25",
+      "abstract": {
+        "en": "Unwrite AI-written paper drafts into paragraph memos and a commented manuscript skeleton (Claude Code plugin)"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/unwrite"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/unwrite"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "Python",
+        "latest_release": "v0.1.0"
       }
     },
     {
@@ -134,6 +175,28 @@
       },
       "extra": {
         "presentation_type": "oral_presentation"
+      }
+    },
+    {
+      "id": "sw-2026-hubops-c2e8",
+      "kind": "software",
+      "title": {
+        "en": "hubops"
+      },
+      "date": "2026-11-10",
+      "abstract": {
+        "en": "An agent workspace for running research projects (runops simulations, obsops analyses) and their papers"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/hubops"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/hubops"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "Python",
+        "latest_release": "v0.8.0"
       }
     },
     {
@@ -213,7 +276,31 @@
       },
       "flags": {
         "refereed": true,
-        "international": true
+        "international": true,
+        "open_access": true
+      }
+    },
+    {
+      "id": "sw-2026-literature-graph-map-9b16",
+      "kind": "software",
+      "title": {
+        "en": "literature-graph-map"
+      },
+      "date": "2026-09-18",
+      "abstract": {
+        "en": "テーマ別の論文比較表と関係図をまとめる文献マップ"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/literature-graph-map",
+        "https://nkzono99.github.io/literature-graph-map/"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/literature-graph-map"
+      },
+      "extra": {
+        "license": "MIT",
+        "language": "Python",
+        "homepage": "https://nkzono99.github.io/literature-graph-map/"
       }
     },
     {
@@ -476,6 +563,24 @@
       "extra": {
         "language": "C",
         "latest_release": "v2.3.7"
+      }
+    },
+    {
+      "id": "sw-2026-paperops-5526",
+      "kind": "software",
+      "title": {
+        "en": "paperops"
+      },
+      "date": "2026-04-12",
+      "urls": [
+        "https://github.com/Nkzono99/paperops"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/paperops"
+      },
+      "extra": {
+        "language": "Python",
+        "latest_release": "v2.8.0"
       }
     },
     {
@@ -2231,28 +2336,6 @@
       }
     },
     {
-      "id": "sw-2021-vdist-solver-bce9",
-      "kind": "software",
-      "title": {
-        "en": "vdist-solver"
-      },
-      "date": "2021-06-04",
-      "abstract": {
-        "en": "Velocity distribution function solver using Liouville's theorem"
-      },
-      "urls": [
-        "https://github.com/Nkzono99/vdist-solver"
-      ],
-      "identifiers": {
-        "github": "Nkzono99/vdist-solver"
-      },
-      "extra": {
-        "license": "MIT",
-        "language": "Python",
-        "latest_release": "v1.1.3"
-      }
-    },
-    {
       "id": "pres-2021-4d03",
       "kind": "presentation",
       "subtype": "oral",
@@ -2591,5 +2674,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "a09f185b6a6c"
+  "digest": "deb6375a8f7e"
 }
