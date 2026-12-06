@@ -10,7 +10,13 @@
       "en",
       "ja"
     ],
-    "default_lang": "en"
+    "default_lang": "en",
+    "tagline": {
+      "en": "Space plasma physics and lunar surface charging",
+      "ja": "宇宙プラズマ物理・月面帯電"
+    },
+    "og_image": "",
+    "google_site_verification": ""
   },
   "profile": {
     "name": {
@@ -59,7 +65,8 @@
     "identifiers": {
       "orcid": "0000-0003-3995-1682",
       "researchmap": "j-nakazono",
-      "google_scholar": "1CvVnPsAAAAJ"
+      "google_scholar": "1CvVnPsAAAAJ",
+      "github": "Nkzono99"
     },
     "contact": {
       "email": "nakazono.jin@port.kobe-u.ac.jp"
@@ -199,7 +206,7 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python",
-        "latest_release": "v0.8.0"
+        "latest_release": "v0.8.1"
       }
     },
     {
@@ -2679,5 +2686,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "e5b70229179f"
+  "digest": "afbdec5cc09c"
 }
