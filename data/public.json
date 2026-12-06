@@ -523,6 +523,30 @@
       }
     },
     {
+      "id": "data-2026-supporting-datasets-scripts-plasma-551b",
+      "kind": "dataset",
+      "status": "published",
+      "title": {
+        "en": "Supporting datasets and scripts for \"Plasma and electric environment within lunar pits and caves exposed to the solar wind\""
+      },
+      "authors": {
+        "en": [
+          "Yohei Miyake",
+          "Jin Nakazono"
+        ]
+      },
+      "date": "2026-07-25",
+      "venue": {
+        "en": "Zenodo (CERN European Organization for Nuclear Research)"
+      },
+      "identifiers": {
+        "doi": "10.5281/zenodo.21411930"
+      },
+      "flags": {
+        "open_access": true
+      }
+    },
+    {
       "id": "sw-2026-sopran-93eb",
       "kind": "software",
       "title": {
@@ -2345,6 +2369,30 @@
       }
     },
     {
+      "id": "data-2022-numerical-simulations-unconventional-surface-cd5f",
+      "kind": "dataset",
+      "status": "published",
+      "title": {
+        "en": "Numerical Simulations on Unconventional Surface Charging within Deep Cavities in the Solar Wind Plasma."
+      },
+      "authors": {
+        "en": [
+          "Jin Nakazono",
+          "Yohei Miyake"
+        ]
+      },
+      "date": "2022-08-30",
+      "venue": {
+        "en": "Zenodo (CERN European Organization for Nuclear Research)"
+      },
+      "identifiers": {
+        "doi": "10.5281/zenodo.7033349"
+      },
+      "flags": {
+        "open_access": true
+      }
+    },
+    {
       "id": "pres-2022-7bd9",
       "kind": "presentation",
       "subtype": "oral",
@@ -2818,5 +2866,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "6098df37c930"
+  "digest": "16031c868b66"
 }
