@@ -2157,7 +2157,8 @@
         "doi": "10.1029/2022je007589"
       },
       "flags": {
-        "refereed": true
+        "refereed": true,
+        "international": true
       }
     },
     {
@@ -2678,5 +2679,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "799cab0ed2a3"
+  "digest": "e5b70229179f"
 }
