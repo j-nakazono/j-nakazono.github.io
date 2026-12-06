@@ -18,83 +18,98 @@
 </header>
 <main class="wrap">
 <h1>Software</h1>
-<ul class="cards">
-  <li class="card" id="sw-2020-emout-a4e5">
-    <h2><a href="https://github.com/Nkzono99/emout">emout</a></h2>
-<p>A Python library for loading, analyzing, and visualizing EMSES simulation output files.</p>    <p class="meta">
-<span class="tag">Python</span><span class="tag">MIT</span><span class="tag">v2.23.1</span>    </p>
+<p class="toc"><a href="#simulation">Simulation codes and physical models</a><a href="#emses">EMSES tools</a><a href="#libraries">Numerical libraries</a><a href="#workflow">Research workflow and data analysis</a></p>
+<section class="sw-group" id="simulation">
+<h2>Simulation codes and physical models</h2><ul class="cards">
+  <li class="card" id="sw-2026-beach-0870">
+    <h3><a href="https://github.com/Nkzono99/BEACH">BEACH</a></h3>
+<p>BEACH (BEM + Accumulated CHarge): a Fortran-based surface-charging and test-particle simulator with Python post-processing tools.</p>    <p class="meta">
+<span class="tag">Fortran</span><span class="tag">Apache-2.0</span><span class="tag">v4.4.0</span>    </p>
   </li>
-  <li class="card" id="sw-2020-emses-inp-generator-ab31">
-    <h2><a href="https://github.com/Nkzono99/emses_inp_generator">emses_inp_generator</a></h2>
-<p>EMSESに用いるパラメータファイル「plasma.inp」の自動生成ツール</p>    <p class="meta">
-<span class="tag">Python</span><span class="tag">MIT</span><span class="tag">v1.5.0</span>    </p>
+  <li class="card" id="sw-2026-grain-be42">
+    <h3><a href="https://github.com/Nkzono99/GRAIN">GRAIN</a></h3>
+<p>GRAIN — Granular Regolith Assembly and Interaction Numerics. 3D DEM for regolith grain packings.</p>    <p class="meta">
+<span class="tag">Fortran</span><span class="tag">MPL-2.0</span><span class="tag">v0.4.1</span>    </p>
   </li>
-  <li class="card" id="sw-2021-finbound-f8e2">
-    <h2><a href="https://github.com/Nkzono99/finbound">finbound</a></h2>
-<p>Internal boundary processing library for Fortran.</p>    <p class="meta">
-<span class="tag">Fortran</span><span class="tag">MIT</span><span class="tag">v0.7.1</span>    </p>
+  <li class="card" id="sw-2026-sheath-model-085a">
+    <h3><a href="https://github.com/Nkzono99/sheath-model">sheath-model</a></h3>
+<p>Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches.</p>    <p class="meta">
+<span class="tag">Fortran</span><span class="tag">MIT</span><span class="tag">v0.3.4</span>    </p>
   </li>
   <li class="card" id="sw-2021-vdist-solver-bce9">
-    <h2><a href="https://github.com/Nkzono99/vdist-solver">vdist-solver</a></h2>
+    <h3><a href="https://github.com/Nkzono99/vdist-solver">vdist-solver</a></h3>
 <p>Velocity distribution function solver using Liouville&#39;s theorem</p>    <p class="meta">
 <span class="tag">Python</span><span class="tag">MIT</span><span class="tag">v1.1.3</span>    </p>
   </li>
   <li class="card" id="sw-2024-vdist-solver-fortran-312c">
-    <h2><a href="https://github.com/Nkzono99/vdist-solver-fortran">vdist-solver-fortran</a></h2>
+    <h3><a href="https://github.com/Nkzono99/vdist-solver-fortran">vdist-solver-fortran</a></h3>
 <p>Velocity distribution solver for python written in Fortran</p>    <p class="meta">
 <span class="tag">Fortran</span><span class="tag">Apache-2.0</span><span class="tag">v1.9.0</span>    </p>
   </li>
   <li class="card" id="sw-2025-secondary-electron-model-d9b5">
-    <h2><a href="https://github.com/Nkzono99/Secondary-Electron-Model">Secondary-Electron-Model</a></h2>
+    <h3><a href="https://github.com/Nkzono99/Secondary-Electron-Model">Secondary-Electron-Model</a></h3>
 <p>Secondary Electron Model</p>    <p class="meta">
 <span class="tag">Fortran</span><span class="tag">Apache-2.0</span>    </p>
   </li>
-  <li class="card" id="sw-2026-beach-0870">
-    <h2><a href="https://github.com/Nkzono99/BEACH">BEACH</a></h2>
-<p>BEACH (BEM + Accumulated CHarge): a Fortran-based surface-charging and test-particle simulator with Python post-processing tools.</p>    <p class="meta">
-<span class="tag">Fortran</span><span class="tag">Apache-2.0</span><span class="tag">v4.4.0</span>    </p>
+</ul>
+</section>
+<section class="sw-group" id="emses">
+<h2>EMSES tools</h2><p class="sw-summary">Utilities for the EMSES particle-in-cell plasma simulation code.</p><ul class="cards">
+  <li class="card" id="sw-2020-emout-a4e5">
+    <h3><a href="https://github.com/Nkzono99/emout">emout</a></h3>
+<p>A Python library for loading, analyzing, and visualizing EMSES simulation output files.</p>    <p class="meta">
+<span class="tag">Python</span><span class="tag">MIT</span><span class="tag">v2.23.1</span>    </p>
   </li>
-  <li class="card" id="sw-2026-ewald2p-recip-f9c3">
-    <h2><a href="https://github.com/Nkzono99/ewald2p-recip">ewald2p-recip</a></h2>
-<p>Fortran library for the reciprocal-space part of the neutral 2-periodic Ewald sum for Coulomb point charges.</p>    <p class="meta">
-<span class="tag">Fortran</span><span class="tag">MIT</span>    </p>
+  <li class="card" id="sw-2020-emses-inp-generator-ab31">
+    <h3><a href="https://github.com/Nkzono99/emses_inp_generator">emses_inp_generator</a></h3>
+<p>EMSESに用いるパラメータファイル「plasma.inp」の自動生成ツール</p>    <p class="meta">
+<span class="tag">Python</span><span class="tag">MIT</span><span class="tag">v1.5.0</span>    </p>
   </li>
-  <li class="card" id="sw-2026-grain-be42">
-    <h2><a href="https://github.com/Nkzono99/GRAIN">GRAIN</a></h2>
-<p>GRAIN — Granular Regolith Assembly and Interaction Numerics. 3D DEM for regolith grain packings.</p>    <p class="meta">
-<span class="tag">Fortran</span><span class="tag">MPL-2.0</span><span class="tag">v0.4.1</span>    </p>
-  </li>
-  <li class="card" id="sw-2026-obsops-2262">
-    <h2><a href="https://github.com/Nkzono99/obsops">obsops</a></h2>
-<p>Project harness for satellite observation data analysis with AI agents</p>    <p class="meta">
-<span class="tag">Python</span><span class="tag">Apache-2.0</span>    </p>
-  </li>
+</ul>
+</section>
+<section class="sw-group" id="libraries">
+<h2>Numerical libraries</h2><ul class="cards">
   <li class="card" id="sw-2026-ohhelp2-f5c2">
-    <h2><a href="https://github.com/Nkzono99/ohhelp2">ohhelp2</a></h2>
+    <h3><a href="https://github.com/Nkzono99/ohhelp2">ohhelp2</a></h3>
 <p>Independent OhHelp v2 line for MPI particle-in-cell load balancing</p>    <p class="meta">
 <span class="tag">C</span><span class="tag">v2.3.7</span>    </p>
   </li>
-  <li class="card" id="sw-2026-profileops-5788">
-    <h2><a href="https://github.com/Nkzono99/profileops">profileops</a></h2>
-<p>Researcher profile registry: reconcile researchmap / ORCID / Crossref / OpenAlex / GitHub and publish a personal site, CV and sync files</p>    <p class="meta">
-<span class="tag">Python</span><span class="tag">Apache-2.0</span>    </p>
+  <li class="card" id="sw-2021-finbound-f8e2">
+    <h3><a href="https://github.com/Nkzono99/finbound">finbound</a></h3>
+<p>Internal boundary processing library for Fortran.</p>    <p class="meta">
+<span class="tag">Fortran</span><span class="tag">MIT</span><span class="tag">v0.7.1</span>    </p>
   </li>
+  <li class="card" id="sw-2026-ewald2p-recip-f9c3">
+    <h3><a href="https://github.com/Nkzono99/ewald2p-recip">ewald2p-recip</a></h3>
+<p>Fortran library for the reciprocal-space part of the neutral 2-periodic Ewald sum for Coulomb point charges.</p>    <p class="meta">
+<span class="tag">Fortran</span><span class="tag">MIT</span>    </p>
+  </li>
+</ul>
+</section>
+<section class="sw-group" id="workflow">
+<h2>Research workflow and data analysis</h2><ul class="cards">
   <li class="card" id="sw-2026-runops-e8ca">
-    <h2><a href="https://github.com/Nkzono99/runops">runops</a></h2>
+    <h3><a href="https://github.com/Nkzono99/runops">runops</a></h3>
 <p>A run management CLI for Slurm-based HPC simulations, supporting parameter surveys, provenance tracking, multi-simulator adapters, and run-centric analysis workflows.</p>    <p class="meta">
 <span class="tag">Python</span><span class="tag">Apache-2.0</span><span class="tag">v2.11.0</span>    </p>
   </li>
-  <li class="card" id="sw-2026-sheath-model-085a">
-    <h2><a href="https://github.com/Nkzono99/sheath-model">sheath-model</a></h2>
-<p>Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches.</p>    <p class="meta">
-<span class="tag">Fortran</span><span class="tag">MIT</span><span class="tag">v0.3.4</span>    </p>
-  </li>
   <li class="card" id="sw-2026-sopran-93eb">
-    <h2><a href="https://github.com/Nkzono99/sopran">sopran</a></h2>
+    <h3><a href="https://github.com/Nkzono99/sopran">sopran</a></h3>
 <p>Satellite Observation Package for Retrieval, Analysis, and Navigation</p>    <p class="meta">
 <span class="tag">Python</span><span class="tag">Apache-2.0</span>    </p>
   </li>
+  <li class="card" id="sw-2026-obsops-2262">
+    <h3><a href="https://github.com/Nkzono99/obsops">obsops</a></h3>
+<p>Project harness for satellite observation data analysis with AI agents</p>    <p class="meta">
+<span class="tag">Python</span><span class="tag">Apache-2.0</span>    </p>
+  </li>
+  <li class="card" id="sw-2026-profileops-5788">
+    <h3><a href="https://github.com/Nkzono99/profileops">profileops</a></h3>
+<p>Researcher profile registry: reconcile researchmap / ORCID / Crossref / OpenAlex / GitHub and publish a personal site, CV and sync files</p>    <p class="meta">
+<span class="tag">Python</span><span class="tag">Apache-2.0</span>    </p>
+  </li>
 </ul>
+</section>
 </main>
 <footer class="site-footer">
   <div class="wrap">

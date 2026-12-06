@@ -58,7 +58,8 @@
     ],
     "identifiers": {
       "orcid": "0000-0003-3995-1682",
-      "researchmap": "j-nakazono"
+      "researchmap": "j-nakazono",
+      "google_scholar": "1CvVnPsAAAAJ"
     },
     "contact": {
       "email": "nakazono.jin@port.kobe-u.ac.jp"
@@ -177,7 +178,6 @@
         "github": "Nkzono99/GRAIN"
       },
       "extra": {
-        "order": 3,
         "license": "MPL-2.0",
         "language": "Fortran",
         "latest_release": "v0.4.1"
@@ -474,7 +474,6 @@
         "github": "Nkzono99/ohhelp2"
       },
       "extra": {
-        "order": 8,
         "language": "C",
         "latest_release": "v2.3.7"
       }
@@ -548,7 +547,6 @@
         "github": "Nkzono99/ewald2p-recip"
       },
       "extra": {
-        "order": 10,
         "license": "MIT",
         "language": "Fortran"
       }
@@ -571,7 +569,6 @@
         "github": "Nkzono99/sheath-model"
       },
       "extra": {
-        "order": 4,
         "license": "MIT",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/sheath-model/",
@@ -685,7 +682,6 @@
         "github": "Nkzono99/BEACH"
       },
       "extra": {
-        "order": 2,
         "license": "Apache-2.0",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/BEACH/",
@@ -1189,7 +1185,6 @@
         "github": "Nkzono99/Secondary-Electron-Model"
       },
       "extra": {
-        "order": 7,
         "license": "Apache-2.0",
         "language": "Fortran"
       }
@@ -1459,7 +1454,6 @@
         "github": "Nkzono99/vdist-solver-fortran"
       },
       "extra": {
-        "order": 5,
         "license": "Apache-2.0",
         "language": "Fortran",
         "latest_release": "v1.9.0"
@@ -2208,7 +2202,6 @@
         "github": "Nkzono99/finbound"
       },
       "extra": {
-        "order": 9,
         "license": "MIT",
         "language": "Fortran",
         "latest_release": "v0.7.1"
@@ -2254,7 +2247,6 @@
         "github": "Nkzono99/vdist-solver"
       },
       "extra": {
-        "order": 5,
         "license": "MIT",
         "language": "Python",
         "latest_release": "v1.1.3"
@@ -2378,7 +2370,6 @@
         "github": "Nkzono99/emout"
       },
       "extra": {
-        "order": 1,
         "license": "MIT",
         "language": "Python",
         "homepage": "https://nkzono99.github.io/emout/",
@@ -2402,7 +2393,6 @@
         "github": "Nkzono99/emses_inp_generator"
       },
       "extra": {
-        "order": 11,
         "license": "MIT",
         "language": "Python",
         "latest_release": "v1.5.0"
@@ -2601,5 +2591,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "4f040e3aaea9"
+  "digest": "a09f185b6a6c"
 }
