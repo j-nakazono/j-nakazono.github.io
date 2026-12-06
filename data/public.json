@@ -738,7 +738,9 @@
         "doi": "10.1029/2025ja034302"
       },
       "flags": {
-        "international": true
+        "international": true,
+        "refereed": true,
+        "open_access": true
       }
     },
     {
@@ -1090,6 +1092,9 @@
       ],
       "identifiers": {
         "doi": "10.48550/arxiv.2410.05913"
+      },
+      "flags": {
+        "open_access": true
       }
     },
     {
@@ -1772,13 +1777,13 @@
         "en": "Journal of Geophysical Research: Planets"
       },
       "urls": [
-        "https://doi.org/10.1002/essoar.10512644.1"
+        "https://doi.org/10.1029/2022JE007589"
       ],
       "roles": [
         "lead"
       ],
       "identifiers": {
-        "doi": "10.1002/essoar.10512644.1"
+        "doi": "10.1029/2022je007589"
       },
       "flags": {
         "refereed": true
@@ -2152,5 +2157,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "860c5102d103"
+  "digest": "2e841836a17a"
 }
