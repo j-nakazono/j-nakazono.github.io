@@ -73,7 +73,7 @@ Full list: https://j-nakazono.github.io/publications.html
 
 - [sheath-model](https://github.com/Nkzono99/sheath-model): Python solver for the Zhao et al. lunar photoelectron sheath model, including Type A/B/C semianalytic branches.
 - [Secondary-Electron-Model](https://github.com/Nkzono99/Secondary-Electron-Model): Secondary Electron Model
-- [tribocharging-fortran](https://github.com/Nkzono99/tribocharging-fortran): Fortran 2008 library of published triboelectric (contact) charging models for insulating grains such as lunar regolith: donor–acceptor, condenser, trapped-electron reservoir, mosaic and stochastic scaling. Usable from DEM, BEM and particle-tracking codes such as GRAIN.
+- [tribocharging-fortran](https://github.com/Nkzono99/tribocharging-fortran): Fortran 2008 library of published triboelectric (contact) charging models for insulating grains such as lunar regolith: donor–acceptor, condenser, trapped-electron reservoir, mosaic and stochastic scaling.
 
 ### EMSES tools
 
