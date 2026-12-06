@@ -41,8 +41,8 @@
       }
     ],
     "bio": {
-      "en": "<p>I am an Assistant Professor at the Graduate School of Law, Kobe University, working in space plasma physics. I use particle-in-cell plasma simulations to study how the lunar surface becomes electrically charged when exposed to the solar wind and solar ultraviolet light. My work focuses on charging inside lunar pits, caves and other cavities, on micro-scale roughness of the regolith surface, and on artificial structures placed on the Moon. The goal is to predict the electrostatic environment for future lunar exploration and human activity. I am also combining observational data with numerical models, including machine-learning approaches, to understand charging structures under varying space plasma conditions.</p>",
-      "ja": "<p>神戸大学大学院法学研究科 助教。専門は宇宙プラズマ物理学です。太陽風プラズマや太陽紫外線にさらされる月面がどのように帯電するかを、プラズマ粒子シミュレーション（PIC法）で研究しています。とくに、縦孔や溶岩チューブなど月面の凹んだ地形、レゴリス表面の微細な凹凸、月面に設置する人工構造物の帯電に注目しています。これらを通じて、将来の月面探査や有人活動に向けた静電環境の予測に取り組んでいます。最近は、観測データと数値モデルを組み合わせた解析や、機械学習による帯電構造の解明も進めています。</p>"
+      "en": "<p>I am an Assistant Professor at the Graduate School of Law, Kobe University, working in space plasma physics. I use particle-in-cell plasma simulations to study how the lunar surface becomes electrically charged when exposed to the solar wind and solar ultraviolet light.</p><p>My work focuses on charging inside lunar pits, caves and other cavities, on micro-scale roughness of the regolith surface, and on artificial structures placed on the Moon. The goal is to predict the electrostatic environment for future lunar exploration and human activity. I am also combining observational data with numerical models, including machine-learning approaches, to understand charging structures under varying space plasma conditions.</p>",
+      "ja": "<p>神戸大学大学院法学研究科 助教。専門は宇宙プラズマ物理学です。太陽風プラズマや太陽紫外線にさらされる月面がどのように帯電するかを、プラズマ粒子シミュレーション（PIC法）で研究しています。</p><p>とくに、縦孔や溶岩チューブなど月面の凹んだ地形、レゴリス表面の微細な凹凸、月面に設置する人工構造物の帯電に注目しています。これらを通じて、将来の月面探査や有人活動に向けた静電環境の予測に取り組んでいます。最近は、観測データと数値モデルを組み合わせた解析や、機械学習による帯電構造の解明も進めています。</p>"
     },
     "links": [
       {
@@ -2867,5 +2867,5 @@
   ],
   "updated": "2026-12-06",
   "updated_at": "2026-12-06T14:27:47Z",
-  "digest": "a25b653ee114"
+  "digest": "719e5fef6260"
 }
