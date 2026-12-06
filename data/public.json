@@ -462,6 +462,38 @@
       }
     },
     {
+      "id": "misc-2026-computer-simulations-spacecraft-potential-6555",
+      "kind": "misc",
+      "subtype": "conference_paper",
+      "status": "published",
+      "title": {
+        "en": "Computer Simulations of Spacecraft Potential Variations Caused by Hypervelocity Dust Impacts"
+      },
+      "authors": {
+        "en": [
+          "Tung-Jun Lin",
+          "Satoshi Kurita",
+          "Hirotsugu Kojima",
+          "Jin Nakazono",
+          "Yohei Miyake",
+          "Hideyuki Usui"
+        ]
+      },
+      "date": "2026-08",
+      "venue": {
+        "en": "XXXVIth URSI General Assembly and Scientific Symposium (URSI GASS 2026)"
+      },
+      "publisher": {
+        "en": "URSI – International Union of Radio Science"
+      },
+      "identifiers": {
+        "doi": "10.46620/ursigass26/vcfj1232"
+      },
+      "flags": {
+        "open_access": true
+      }
+    },
+    {
       "id": "pres-2026-06ae",
       "kind": "presentation",
       "subtype": "invited",
@@ -511,6 +543,38 @@
         "license": "Apache-2.0",
         "language": "Python",
         "homepage": "https://nkzono99.github.io/sopran/"
+      }
+    },
+    {
+      "id": "misc-2026-anomalous-modes-lunar-surface-90e5",
+      "kind": "misc",
+      "subtype": "conference_abstract",
+      "status": "published",
+      "title": {
+        "en": "Anomalous modes of lunar surface charging anticipated by numerical analysis"
+      },
+      "authors": {
+        "en": [
+          "Yohei Miyake",
+          "Jin Nakazono"
+        ]
+      },
+      "date": "2026-07-02",
+      "venue": {
+        "en": "EPSC Abstracts, Europlanet Science Congress (EPSC) 2026"
+      },
+      "publisher": {
+        "en": "Copernicus GmbH"
+      },
+      "pages": "EPSC2026-1171",
+      "urls": [
+        "https://doi.org/10.5194/epsc2026-1171"
+      ],
+      "identifiers": {
+        "doi": "10.5194/epsc2026-1171"
+      },
+      "flags": {
+        "open_access": true
       }
     },
     {
@@ -1905,6 +1969,34 @@
       }
     },
     {
+      "id": "misc-2023-numerical-analysis-intense-surface-db48",
+      "kind": "misc",
+      "subtype": "conference_paper",
+      "status": "published",
+      "title": {
+        "en": "Numerical Analysis of Intense Surface Charging inside Deep Cavities on the Moon"
+      },
+      "authors": {
+        "en": [
+          "Jin Nakazono",
+          "Yohei Miyake"
+        ]
+      },
+      "date": "2023-08",
+      "venue": {
+        "en": "35th URSI General Assembly and Scientific Symposium (URSI GASS 2023)"
+      },
+      "publisher": {
+        "en": "URSI – International Union of Radio Science"
+      },
+      "identifiers": {
+        "doi": "10.46620/ursigass.2023.1547.gylq2852"
+      },
+      "flags": {
+        "open_access": true
+      }
+    },
+    {
       "id": "misc-2023-lunar-plasma-electrostatic-environment-9f67",
       "kind": "misc",
       "subtype": "conference_abstract",
@@ -2726,5 +2818,5 @@
     }
   ],
   "updated": "2026-12-06",
-  "digest": "fa14fcb11894"
+  "digest": "6098df37c930"
 }
