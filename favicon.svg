@@ -1,35 +1,8 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-   width="64"
-   height="64"
-   viewBox="0 0 64 64"
-   version="1.1"
-   id="svg2"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg">
-  <defs
-     id="defs2" />
-  <rect
-     width="64"
-     height="64"
-     rx="13"
-     fill="#111e30"
-     id="rect1" />
-  <path
-     d="M39 12 A21 21 0 1 0 43 50 A22 22 0 0 1 39 12Z"
-     fill="#f0f4f8"
-     id="path1" />
-  <path
-     d="M43 14 Q58 24 48 43"
-     fill="none"
-     stroke="#64d7e1"
-     stroke-width="3.8"
-     stroke-linecap="round"
-     id="path2" />
-  <circle
-     cx="52"
-     cy="25"
-     r="4.6"
-     fill="#64d7e1"
-     id="circle2" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Lunar Plasma">
+  <style>
+    @media (prefers-color-scheme: dark) { .moon { fill: #F0F4F8; } .orbit { stroke: #64D7E1; } .particle { fill: #64D7E1; } }
+  </style>
+  <path class="moon" d="M39 12 A21 21 0 1 0 43 50 A22 22 0 0 1 39 12Z" fill="#172B42"/>
+  <path class="orbit" d="M43 14 Q58 24 48 43" fill="none" stroke="#007C99" stroke-width="2.8" stroke-linecap="round"/>
+  <circle class="particle" cx="52" cy="25" r="4" fill="#007C99"/>
 </svg>
