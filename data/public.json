@@ -37,6 +37,35 @@
         "job": {
           "en": "Assistant Professor",
           "ja": "助教"
+        },
+        "lab": {
+          "en": "Computational Space Science Laboratory",
+          "ja": "計算宇宙科学研究室"
+        },
+        "url": {
+          "en": "https://www.lab.kobe-u.ac.jp/csi-usui/en/index.html",
+          "ja": "https://www.lab.kobe-u.ac.jp/csi-usui/"
+        }
+      }
+    ],
+    "degrees": [
+      {
+        "degree": {
+          "en": "Master of System Informatics",
+          "ja": "修士（システム情報学）"
+        },
+        "institution": {
+          "en": "Kobe University",
+          "ja": "神戸大学"
+        },
+        "date": "2023-03"
+      },
+      {
+        "degree": {
+          "ja": "博士（システム情報学）"
+        },
+        "institution": {
+          "ja": "神戸大学"
         }
       }
     ],
@@ -672,7 +701,7 @@
       },
       "extra": {
         "language": "C",
-        "latest_release": "v2.3.7"
+        "latest_release": "v2.3.8"
       }
     },
     {
@@ -903,7 +932,7 @@
         "license": "Apache-2.0",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/BEACH/",
-        "latest_release": "v4.4.0"
+        "latest_release": "v4.5.0"
       }
     },
     {
@@ -2162,6 +2191,45 @@
       }
     },
     {
+      "id": "pub-2022-unconventional-surface-charging-within-dedb",
+      "kind": "publication",
+      "subtype": "journal_article",
+      "status": "published",
+      "title": {
+        "en": "Unconventional Surface Charging within Deep Cavities on Airless Planetary Bodies: Particle-in-Cell Plasma Simulations"
+      },
+      "authors": {
+        "en": [
+          "Jin Nakazono",
+          "Yohei Miyake"
+        ]
+      },
+      "date": "2023-02-21",
+      "venue": {
+        "en": "Journal of Geophysical Research: Planets"
+      },
+      "publisher": {
+        "en": "American Geophysical Union (AGU)"
+      },
+      "volume": "128",
+      "issue": "2",
+      "pages": "e2022JE007589",
+      "urls": [
+        "https://doi.org/10.1029/2022JE007589",
+        "https://essopenarchive.org/doi/full/10.1002/essoar.10512644.1"
+      ],
+      "roles": [
+        "lead"
+      ],
+      "identifiers": {
+        "doi": "10.1029/2022je007589"
+      },
+      "flags": {
+        "refereed": true,
+        "international": true
+      }
+    },
+    {
       "id": "pres-2023-477c",
       "kind": "presentation",
       "subtype": "poster",
@@ -2283,45 +2351,6 @@
       },
       "extra": {
         "presentation_type": "poster_presentation"
-      }
-    },
-    {
-      "id": "pub-2022-unconventional-surface-charging-within-dedb",
-      "kind": "publication",
-      "subtype": "journal_article",
-      "status": "published",
-      "title": {
-        "en": "Unconventional Surface Charging within Deep Cavities on Airless Planetary Bodies: Particle-in-Cell Plasma Simulations"
-      },
-      "authors": {
-        "en": [
-          "Jin Nakazono",
-          "Yohei Miyake"
-        ]
-      },
-      "date": "2022-11-09",
-      "venue": {
-        "en": "Journal of Geophysical Research: Planets"
-      },
-      "publisher": {
-        "en": "American Geophysical Union (AGU)"
-      },
-      "volume": "128",
-      "issue": "2",
-      "pages": "e2022JE007589",
-      "urls": [
-        "https://doi.org/10.1029/2022JE007589",
-        "https://essopenarchive.org/doi/full/10.1002/essoar.10512644.1"
-      ],
-      "roles": [
-        "lead"
-      ],
-      "identifiers": {
-        "doi": "10.1029/2022je007589"
-      },
-      "flags": {
-        "refereed": true,
-        "international": true
       }
     },
     {
@@ -2865,7 +2894,7 @@
       }
     }
   ],
-  "updated": "2026-12-06",
-  "updated_at": "2026-12-06T17:51:59Z",
-  "digest": "ba0d931ced60"
+  "updated": "2026-12-07",
+  "updated_at": "2026-12-07T16:18:04Z",
+  "digest": "30532188140b"
 }
