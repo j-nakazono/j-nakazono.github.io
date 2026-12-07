@@ -4,7 +4,7 @@
 
 I am an Assistant Professor at the Graduate School of Law, Kobe University, working in space plasma physics. I use particle-in-cell plasma simulations to study how the lunar surface becomes electrically charged when exposed to the solar wind and solar ultraviolet light. My work focuses on charging inside lunar pits, caves and other cavities, on micro-scale roughness of the regolith surface, and on artificial structures placed on the Moon. The goal is to predict the electrostatic environment for future lunar exploration and human activity. I am also combining observational data with numerical models, including machine-learning approaches, to understand charging structures under varying space plasma conditions.
 
-This file summarizes the public profile at https://j-nakazono.github.io/ for AI assistants and search tools. The same data is published as JSON (https://j-nakazono.github.io/data/public.json) and BibTeX (https://j-nakazono.github.io/data/publications.bib).
+This file summarizes the public profile at https://j-nakazono.com/ for AI assistants and search tools. The same data is published as JSON (https://j-nakazono.com/data/public.json) and BibTeX (https://j-nakazono.com/data/publications.bib).
 
 ## Identity
 
@@ -25,7 +25,7 @@ Lunar pits and the lava tubes beneath them are candidate sites for future explor
 
 - Related: Plasma and Electric Environment Within Lunar Pits and Caves Exposed to the Solar Wind — https://doi.org/10.1029/2026gl125862
 
-More: https://j-nakazono.github.io/research.html#theme-lunar-pits-caves
+More: https://j-nakazono.com/research.html#theme-lunar-pits-caves
 
 ### Electrostatic charging of lunar cavities
 
@@ -35,7 +35,7 @@ Craters, pits and small-scale roughness of the regolith create shadowed cavities
 - Related: Size‐Dependent Surface Charging of Lunar Cavities Exposed to the Solar Wind — https://doi.org/10.1029/2024ja033490
 - Related: Unconventional Surface Charging within Deep Cavities on Airless Planetary Bodies: Particle-in-Cell Plasma Simulations — https://doi.org/10.1029/2022je007589
 
-More: https://j-nakazono.github.io/research.html#theme-lunar-cavity-charging
+More: https://j-nakazono.com/research.html#theme-lunar-cavity-charging
 
 ## Publications
 
@@ -56,11 +56,11 @@ More: https://j-nakazono.github.io/research.html#theme-lunar-cavity-charging
 - 三宅洋平, 臼井英之, 小嶋浩嗣, 西野真木, 寺田直樹, 岡村美穂, 中澤和也, 室賀健太, 高木淳也, 中園仁, 田邊正樹. Particle Simulations on Space Plasma Interactions with Solar System Small Bodies. 京都大学電波科学計算機実験共同利用研究成果報告書(Web), 2021, 2022.
 - 中園仁, 三宅洋平, 臼井英之. Numerical Simulations on Surface Charging Properties of Lunar Surface Cavities. 日本地球惑星科学連合大会予稿集(Web), 2021, 2021.
 
-Full list: https://j-nakazono.github.io/publications.html
+Full list: https://j-nakazono.com/publications.html
 
 ## Presentations
 
-51 conference presentations, including 3 invited. List: https://j-nakazono.github.io/presentations.html
+51 conference presentations, including 3 invited. List: https://j-nakazono.com/presentations.html
 
 ## Software
 
@@ -103,14 +103,14 @@ Full list: https://j-nakazono.github.io/publications.html
 
 ## Pages
 
-- [Home](https://j-nakazono.github.io/) (ja: https://j-nakazono.github.io/ja/)
-- [Research](https://j-nakazono.github.io/research.html) (ja: https://j-nakazono.github.io/ja/research.html)
-- [Publications](https://j-nakazono.github.io/publications.html) (ja: https://j-nakazono.github.io/ja/publications.html)
-- [Presentations](https://j-nakazono.github.io/presentations.html) (ja: https://j-nakazono.github.io/ja/presentations.html)
-- [Software](https://j-nakazono.github.io/software.html) (ja: https://j-nakazono.github.io/ja/software.html)
-- [CV](https://j-nakazono.github.io/cv.html) (ja: https://j-nakazono.github.io/ja/cv.html)
-- [News](https://j-nakazono.github.io/news.html) (ja: https://j-nakazono.github.io/ja/news.html)
-- [Contact](https://j-nakazono.github.io/contact.html) (ja: https://j-nakazono.github.io/ja/contact.html)
+- [Home](https://j-nakazono.com/) (ja: https://j-nakazono.com/ja/)
+- [Research](https://j-nakazono.com/research.html) (ja: https://j-nakazono.com/ja/research.html)
+- [Publications](https://j-nakazono.com/publications.html) (ja: https://j-nakazono.com/ja/publications.html)
+- [Presentations](https://j-nakazono.com/presentations.html) (ja: https://j-nakazono.com/ja/presentations.html)
+- [Software](https://j-nakazono.com/software.html) (ja: https://j-nakazono.com/ja/software.html)
+- [CV](https://j-nakazono.com/cv.html) (ja: https://j-nakazono.com/ja/cv.html)
+- [News](https://j-nakazono.com/news.html) (ja: https://j-nakazono.com/ja/news.html)
+- [Contact](https://j-nakazono.com/contact.html) (ja: https://j-nakazono.com/ja/contact.html)
 
 ## 日本語
 
@@ -119,4 +119,4 @@ Full list: https://j-nakazono.github.io/publications.html
 
 神戸大学大学院法学研究科 助教。専門は宇宙プラズマ物理学です。太陽風プラズマや太陽紫外線にさらされる月面がどのように帯電するかを、プラズマ粒子シミュレーション（PIC法）で研究しています。 とくに、縦孔や溶岩チューブなど月面の凹んだ地形、レゴリス表面の微細な凹凸、月面に設置する人工構造物の帯電に注目しています。これらを通じて、将来の月面探査や有人活動に向けた静電環境の予測に取り組んでいます。最近は、観測データと数値モデルを組み合わせた解析や、機械学習による帯電構造の解明も進めています。
 
-日本語版: https://j-nakazono.github.io/ja/
+日本語版: https://j-nakazono.com/ja/

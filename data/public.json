@@ -1,7 +1,7 @@
 {
   "schema": "profileops.public/1",
   "site": {
-    "base_url": "https://j-nakazono.github.io/",
+    "base_url": "https://j-nakazono.com/",
     "title": {
       "en": "",
       "ja": ""
@@ -2897,5 +2897,5 @@
   ],
   "updated": "2026-12-07",
   "updated_at": "2026-12-07T16:23:52Z",
-  "digest": "28ed77f76ae4"
+  "digest": "7b5df3d0111d"
 }
