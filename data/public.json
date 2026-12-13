@@ -2424,6 +2424,25 @@
       }
     },
     {
+      "id": "sw-2022-emses-38d1",
+      "kind": "software",
+      "title": {
+        "en": "EMSES"
+      },
+      "date": "2022-07-03",
+      "abstract": {
+        "en": "A 3D electromagnetic particle-in-cell code for plasma–spacecraft and plasma–surface interactions (Miyake & Usui, 2009). Involved in its development since 2022. Source is not public.",
+        "ja": "宇宙機・天体表面とプラズマの相互作用を解析する3次元電磁粒子シミュレーションコード（Miyake & Usui, 2009）。2022年から開発に関わる。ソースは非公開。"
+      },
+      "urls": [
+        "https://doi.org/10.1063/1.3147922"
+      ],
+      "extra": {
+        "language": "Fortran",
+        "role": "developer"
+      }
+    },
+    {
       "id": "pres-2022-7bd9",
       "kind": "presentation",
       "subtype": "oral",
@@ -2897,6 +2916,6 @@
     }
   ],
   "updated": "2026-12-13",
-  "updated_at": "2026-12-13T09:07:07Z",
-  "digest": "4b55bb4a0dce"
+  "updated_at": "2026-12-13T09:17:39Z",
+  "digest": "15fe073b7f9c"
 }
