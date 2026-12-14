@@ -237,7 +237,7 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python",
-        "latest_release": "v0.11.0"
+        "latest_release": "v0.13.1"
       }
     },
     {
@@ -284,7 +284,7 @@
       "extra": {
         "license": "MPL-2.0",
         "language": "Fortran",
-        "latest_release": "v0.5.0"
+        "latest_release": "v0.5.1"
       }
     },
     {
@@ -724,7 +724,7 @@
       },
       "extra": {
         "language": "Python",
-        "latest_release": "v2.8.1"
+        "latest_release": "v2.8.2"
       }
     },
     {
@@ -776,7 +776,7 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python",
-        "latest_release": "v2.14.0"
+        "latest_release": "v2.14.1"
       }
     },
     {
@@ -821,7 +821,7 @@
         "license": "MIT",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/sheath-model/",
-        "latest_release": "v0.5.0"
+        "latest_release": "v0.7.0"
       }
     },
     {
@@ -934,7 +934,7 @@
         "license": "Apache-2.0",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/BEACH/",
-        "latest_release": "v4.6.1"
+        "latest_release": "v4.7.0"
       }
     },
     {
@@ -2698,7 +2698,7 @@
         "license": "MIT",
         "language": "Python",
         "homepage": "https://nkzono99.github.io/emout/",
-        "latest_release": "v2.23.1"
+        "latest_release": "v2.24.0"
       }
     },
     {
@@ -2915,7 +2915,7 @@
       }
     }
   ],
-  "updated": "2026-12-13",
-  "updated_at": "2026-12-13T09:17:39Z",
-  "digest": "15fe073b7f9c"
+  "updated": "2026-12-14",
+  "updated_at": "2026-12-14T09:31:04Z",
+  "digest": "5b31617e9334"
 }
