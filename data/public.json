@@ -125,7 +125,7 @@
       "extra": {
         "language": "TypeScript",
         "license": "Apache-2.0",
-        "latest_release": "v0.2.35"
+        "latest_release": "v0.2.36"
       }
     },
     {
@@ -261,7 +261,7 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python",
-        "latest_release": "v0.15.0"
+        "latest_release": "v0.16.0"
       }
     },
     {
@@ -308,7 +308,7 @@
       "extra": {
         "license": "MPL-2.0",
         "language": "Fortran",
-        "latest_release": "v0.5.1"
+        "latest_release": "v0.6.0"
       }
     },
     {
@@ -748,7 +748,8 @@
       },
       "extra": {
         "language": "Python",
-        "latest_release": "v2.8.2"
+        "latest_release": "v2.8.2",
+        "license": "Apache-2.0"
       }
     },
     {
@@ -845,7 +846,7 @@
         "license": "MIT",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/sheath-model/",
-        "latest_release": "v0.10.0"
+        "latest_release": "v0.11.0"
       }
     },
     {
@@ -958,7 +959,7 @@
         "license": "Apache-2.0",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/BEACH/",
-        "latest_release": "v4.8.1"
+        "latest_release": "v4.8.2"
       }
     },
     {
@@ -2940,6 +2941,6 @@
     }
   ],
   "updated": "2026-12-15",
-  "updated_at": "2026-12-15T01:03:27Z",
-  "digest": "ca9ca2011a6d"
+  "updated_at": "2026-12-15T15:25:16Z",
+  "digest": "adfd1173fc7a"
 }
