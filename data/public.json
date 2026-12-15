@@ -108,14 +108,15 @@
       "id": "sw-2026-transplate-bd9c",
       "kind": "software",
       "title": {
-        "en": "transplate"
+        "en": "Transplate"
       },
       "date": "2026-12-09",
       "abstract": {
         "ja": "日本語と英語の対訳を見比べながら、LaTeX 原稿に校閲コメントを付けられます。",
-        "en": "Transparent bilingual LaTeX manuscript review desktop (transparent + translate)."
+        "en": "Review LaTeX manuscripts by comparing Japanese and English passages and adding comments to the source."
       },
       "urls": [
+        "https://transplate.j-nakazono.com/",
         "https://github.com/Nkzono99/transplate"
       ],
       "identifiers": {
@@ -124,7 +125,7 @@
       "extra": {
         "language": "TypeScript",
         "license": "Apache-2.0",
-        "latest_release": "v0.2.34"
+        "latest_release": "v0.2.35"
       }
     },
     {
@@ -2939,6 +2940,6 @@
     }
   ],
   "updated": "2026-12-15",
-  "updated_at": "2026-12-15T01:01:14Z",
-  "digest": "1c1bf79ce397"
+  "updated_at": "2026-12-15T01:03:27Z",
+  "digest": "ca9ca2011a6d"
 }

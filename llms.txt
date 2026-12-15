@@ -98,7 +98,7 @@ Full list: https://j-nakazono.com/publications.html
 - [runops](https://github.com/Nkzono99/runops): A run management CLI for Slurm-based HPC simulations, supporting parameter surveys, provenance tracking, multi-simulator adapters, and run-centric analysis workflows.
 - [obsops](https://github.com/Nkzono99/obsops): Project harness for satellite observation data analysis with AI agents
 - [paperops](https://github.com/Nkzono99/paperops): Write a research paper with an AI agent: from claim design to figures, manuscript and PDF, with the author's edits kept as style rules for the next draft
-- [transplate](https://github.com/Nkzono99/transplate): Transparent bilingual LaTeX manuscript review desktop (transparent + translate).
+- [Transplate](https://transplate.j-nakazono.com/): Review LaTeX manuscripts by comparing Japanese and English passages and adding comments to the source.
 - [unwrite](https://github.com/Nkzono99/unwrite): Unwrite AI-written paper drafts into paragraph memos and a commented manuscript skeleton (Claude Code plugin)
 - [literature-graph-map](https://github.com/Nkzono99/literature-graph-map): テーマ別の論文比較表と関係図をまとめる文献マップ
 - [profileops](https://github.com/Nkzono99/profileops): Researcher profile registry: reconcile researchmap / ORCID / Crossref / OpenAlex / GitHub and publish a personal site, CV and sync files
