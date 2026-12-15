@@ -1,4 +1,5 @@
 id,kind,subtype,status,date,title_en,title_ja,authors_en,authors_ja,venue_en,venue_ja,volume,issue,pages,doi,arxiv,refereed,invited,url
+sw-2026-transplate-bd9c,software,,,2026-12-09,transplate,,,,,,,,,,,,,https://github.com/Nkzono99/transplate
 sw-2026-profileops-5788,software,,,2026-12-06,profileops,,,,,,,,,,,,,https://github.com/Nkzono99/profileops
 sw-2026-tribocharging-fortran-60c4,software,,,2026-12-03,tribocharging-fortran,,,,,,,,,,,,,https://github.com/Nkzono99/tribocharging-fortran
 sw-2026-obsops-2262,software,,,2026-12-02,obsops,,,,,,,,,,,,,https://github.com/Nkzono99/obsops
