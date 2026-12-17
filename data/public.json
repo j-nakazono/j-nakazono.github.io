@@ -168,7 +168,7 @@
       "extra": {
         "license": "MPL-2.0",
         "language": "Fortran",
-        "latest_release": "v0.3.0"
+        "latest_release": "v0.3.1"
       }
     },
     {
@@ -347,6 +347,30 @@
         "international": true,
         "open_access": true
       }
+    },
+    {
+      "id": "news-2026-kobe-university-press-release-765e",
+      "kind": "news",
+      "title": {
+        "ja": "神戸大学プレスリリース「月の地下空洞に潜む未知の静電気環境を解明」",
+        "en": "Kobe University press release: “Uncovering a Hidden Electrostatic Environment in Lunar Underground Caves”"
+      },
+      "date": "2026-11-06",
+      "abstract": {
+        "ja": "Geophysical Research Letters に掲載された論文（Miyake & Nakazono, 2026）について、神戸大学からプレスリリースが出ました。スーパーコンピュータによる大規模プラズマ粒子シミュレーションで、月の縦孔とそれにつながる地下空洞の床面に最大約 100 V の電位差と数十 V/m の電場が生じ、二次電子や散乱イオンが空洞の奥まで入り込むことを示しました。",
+        "en": "Kobe University issued a press release on our paper in Geophysical Research Letters (Miyake & Nakazono, 2026). Large-scale plasma simulations show potential differences of up to about 100 V and electric fields of tens of V/m across the floors of lunar pits and caves, with secondary electrons and scattered ions reaching deep into the caves."
+      },
+      "urls": [
+        "https://www.kobe-u.ac.jp/ja/news/article/20261106-68407/",
+        "https://www.kobe-u.ac.jp/sites/default/files/doc-article/2026-11/20261106_press_miyake_en.pdf",
+        "https://doi.org/10.1029/2026GL125862"
+      ],
+      "relations": [
+        {
+          "type": "about",
+          "id": "pub-2026-plasma-electric-environment-within-c956"
+        }
+      ]
     },
     {
       "id": "sw-2026-literature-graph-map-9b16",
@@ -846,7 +870,7 @@
         "license": "MIT",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/sheath-model/",
-        "latest_release": "v0.11.0"
+        "latest_release": "v0.12.0"
       }
     },
     {
@@ -959,7 +983,7 @@
         "license": "Apache-2.0",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/BEACH/",
-        "latest_release": "v4.8.2"
+        "latest_release": "v4.9.0"
       }
     },
     {
@@ -1197,6 +1221,29 @@
       "extra": {
         "presentation_type": "oral_presentation"
       }
+    },
+    {
+      "id": "news-2025-kobe-university-press-release-d95b",
+      "kind": "news",
+      "title": {
+        "ja": "神戸大学プレスリリース「太陽活動が月面電気環境を左右する新たな仕組みを発見」",
+        "en": "Kobe University press release (in Japanese): “New mechanism by which solar activity governs the electric environment of the lunar surface”"
+      },
+      "date": "2025-10-07",
+      "abstract": {
+        "ja": "Journal of Geophysical Research: Space Physics に掲載された論文（Nakazono, Miyake & Miloch, 2025）について、神戸大学からプレスリリースが出ました。100 回を超える 3 次元プラズマ粒子シミュレーションにより、太陽風が「遅すぎず速すぎない」中間の速度のときにだけ、月面のくぼ地の底に顕著な正の電荷が蓄積することを示しました。",
+        "en": "Kobe University issued a press release (in Japanese) on our paper in the Journal of Geophysical Research: Space Physics (Nakazono, Miyake & Miloch, 2025). More than 100 3D particle-in-cell simulations show that the floors of lunar cavities charge strongly positive only when the solar wind is neither too slow nor too fast relative to its thermal speed."
+      },
+      "urls": [
+        "https://www.kobe-u.ac.jp/ja/news/article/20251007-67171/",
+        "https://doi.org/10.1029/2025JA034302"
+      ],
+      "relations": [
+        {
+          "type": "about",
+          "id": "pub-2025-electrostatic-charging-lunar-cavities-82f6"
+        }
+      ]
     },
     {
       "id": "pub-2025-electrostatic-charging-lunar-cavities-82f6",
@@ -2941,6 +2988,6 @@
     }
   ],
   "updated": "2026-12-17",
-  "updated_at": "2026-12-17T01:47:12Z",
-  "digest": "41285762cadc"
+  "updated_at": "2026-12-17T17:07:15Z",
+  "digest": "3a1bbc170193"
 }
