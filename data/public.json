@@ -367,7 +367,7 @@
       ],
       "relations": [
         {
-          "type": "about",
+          "type": "related",
           "id": "pub-2026-plasma-electric-environment-within-c956"
         }
       ]
@@ -1240,7 +1240,7 @@
       ],
       "relations": [
         {
-          "type": "about",
+          "type": "related",
           "id": "pub-2025-electrostatic-charging-lunar-cavities-82f6"
         }
       ]
@@ -2989,5 +2989,5 @@
   ],
   "updated": "2026-12-17",
   "updated_at": "2026-12-17T17:07:15Z",
-  "digest": "3a1bbc170193"
+  "digest": "0bb8b1abb1e3"
 }
