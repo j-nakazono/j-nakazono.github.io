@@ -125,7 +125,7 @@
       "extra": {
         "language": "TypeScript",
         "license": "Apache-2.0",
-        "latest_release": "v0.2.39"
+        "latest_release": "v0.2.42"
       }
     },
     {
@@ -261,7 +261,7 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python",
-        "latest_release": "v0.16.0"
+        "latest_release": "v0.18.0"
       }
     },
     {
@@ -748,7 +748,7 @@
       },
       "extra": {
         "language": "Python",
-        "latest_release": "v2.8.2",
+        "latest_release": "v2.9.0",
         "license": "Apache-2.0"
       }
     },
@@ -2940,7 +2940,7 @@
       }
     }
   ],
-  "updated": "2026-12-16",
-  "updated_at": "2026-12-16T09:30:42Z",
-  "digest": "60eb559eafe4"
+  "updated": "2026-12-17",
+  "updated_at": "2026-12-17T01:47:12Z",
+  "digest": "41285762cadc"
 }
