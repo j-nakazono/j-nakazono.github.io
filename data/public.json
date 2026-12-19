@@ -261,7 +261,7 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python",
-        "latest_release": "v0.18.0"
+        "latest_release": "v0.19.0"
       }
     },
     {
@@ -870,7 +870,7 @@
         "license": "MIT",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/sheath-model/",
-        "latest_release": "v0.12.0"
+        "latest_release": "v0.14.0"
       }
     },
     {
@@ -983,7 +983,7 @@
         "license": "Apache-2.0",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/BEACH/",
-        "latest_release": "v4.9.0"
+        "latest_release": "v4.10.0"
       }
     },
     {
@@ -2987,7 +2987,7 @@
       }
     }
   ],
-  "updated": "2026-12-17",
-  "updated_at": "2026-12-17T17:07:15Z",
-  "digest": "0bb8b1abb1e3"
+  "updated": "2026-12-19",
+  "updated_at": "2026-12-19T00:27:49Z",
+  "digest": "2ce99df48c69"
 }
