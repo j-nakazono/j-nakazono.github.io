@@ -125,7 +125,7 @@
       "extra": {
         "language": "TypeScript",
         "license": "Apache-2.0",
-        "latest_release": "v0.2.55"
+        "latest_release": "v0.2.57"
       }
     },
     {
@@ -261,7 +261,7 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python",
-        "latest_release": "v0.22.0"
+        "latest_release": "v0.23.1"
       }
     },
     {
@@ -2987,7 +2987,7 @@
       }
     }
   ],
-  "updated": "2026-12-22",
-  "updated_at": "2026-12-22T02:40:32Z",
-  "digest": "ebceebccad8e"
+  "updated": "2026-12-23",
+  "updated_at": "2026-12-23T01:21:27Z",
+  "digest": "1a9db7d5bc30"
 }
