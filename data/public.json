@@ -751,7 +751,7 @@
       },
       "extra": {
         "language": "C",
-        "latest_release": "v2.7.1"
+        "latest_release": "v2.7.2"
       }
     },
     {
@@ -2987,7 +2987,7 @@
       }
     }
   ],
-  "updated": "2026-12-25",
-  "updated_at": "2026-12-25T01:18:02Z",
-  "digest": "dc401c3c5198"
+  "updated": "2026-12-26",
+  "updated_at": "2026-12-26T01:08:21Z",
+  "digest": "004cb09a1b98"
 }
