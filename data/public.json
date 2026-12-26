@@ -105,6 +105,48 @@
   },
   "records": [
     {
+      "id": "sw-2026-umbra-b890",
+      "kind": "software",
+      "title": {
+        "en": "umbra"
+      },
+      "date": "2026-12-24",
+      "abstract": {
+        "en": "UMBRA: 3-D MHD of a stellar wind around an absorbing, resistive body (the Moon) and its wake. Fortran + MPI, derived from OpenMHD."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/umbra"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/umbra"
+      },
+      "extra": {
+        "license": "GPL-3.0",
+        "language": "Fortran"
+      }
+    },
+    {
+      "id": "sw-2026-nagi-dbb5",
+      "kind": "software",
+      "title": {
+        "en": "NAGI"
+      },
+      "date": "2026-12-24",
+      "abstract": {
+        "en": "Noise-free Advection Grid Integrator: electrostatic Vlasov-Poisson solver on phase-space grids"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/NAGI"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/NAGI"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "Fortran"
+      }
+    },
+    {
       "id": "sw-2026-transplate-bd9c",
       "kind": "software",
       "title": {
@@ -147,6 +189,28 @@
       "extra": {
         "license": "Apache-2.0",
         "language": "Python"
+      }
+    },
+    {
+      "id": "sw-2026-drift-872d",
+      "kind": "software",
+      "title": {
+        "en": "DRIFT"
+      },
+      "date": "2026-12-06",
+      "abstract": {
+        "en": "DRIFT (Dust Release, Impact, and Flight Tracker): a forward test-particle simulator for charged dust, with a Fortran MPI core and a Python workflow for fields, charging and release inputs."
+      },
+      "urls": [
+        "https://github.com/Nkzono99/DRIFT"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/DRIFT"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "Python",
+        "latest_release": "v0.2.0"
       }
     },
     {
@@ -309,6 +373,28 @@
         "license": "MPL-2.0",
         "language": "Fortran",
         "latest_release": "v0.6.0"
+      }
+    },
+    {
+      "id": "sw-2026-talus-ea69",
+      "kind": "software",
+      "title": {
+        "en": "talus"
+      },
+      "date": "2026-11-06",
+      "abstract": {
+        "en": "Distributed 3D tetrahedral electrostatic PIC with dielectric surface charging and particle-aware MPI load balancing"
+      },
+      "urls": [
+        "https://github.com/Nkzono99/talus"
+      ],
+      "identifiers": {
+        "github": "Nkzono99/talus"
+      },
+      "extra": {
+        "license": "Apache-2.0",
+        "language": "C++",
+        "latest_release": "v0.4.0"
       }
     },
     {
@@ -2989,5 +3075,5 @@
   ],
   "updated": "2026-12-26",
   "updated_at": "2026-12-26T01:08:21Z",
-  "digest": "004cb09a1b98"
+  "digest": "53f400f66668"
 }

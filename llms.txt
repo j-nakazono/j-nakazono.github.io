@@ -68,6 +68,10 @@ Full list: https://j-nakazono.com/publications.html
 
 - [BEACH](https://github.com/Nkzono99/BEACH): BEACH (BEM + Accumulated CHarge): a Fortran-based surface-charging and test-particle simulator with Python post-processing tools.
 - [GRAIN](https://github.com/Nkzono99/GRAIN): GRAIN — Granular Regolith Assembly and Interaction Numerics. 3D DEM for regolith grain packings.
+- [DRIFT](https://github.com/Nkzono99/DRIFT): DRIFT (Dust Release, Impact, and Flight Tracker): a forward test-particle simulator for charged dust, with a Fortran MPI core and a Python workflow for fields, charging and release inputs.
+- [talus](https://github.com/Nkzono99/talus): Distributed 3D tetrahedral electrostatic PIC with dielectric surface charging and particle-aware MPI load balancing
+- [NAGI](https://github.com/Nkzono99/NAGI): Noise-free Advection Grid Integrator: electrostatic Vlasov-Poisson solver on phase-space grids
+- [umbra](https://github.com/Nkzono99/umbra): UMBRA: 3-D MHD of a stellar wind around an absorbing, resistive body (the Moon) and its wake. Fortran + MPI, derived from OpenMHD.
 
 ### Physical and analytical models
 
