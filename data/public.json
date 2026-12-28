@@ -1069,7 +1069,7 @@
         "license": "Apache-2.0",
         "language": "Fortran",
         "homepage": "https://nkzono99.github.io/BEACH/",
-        "latest_release": "v4.10.2"
+        "latest_release": "v4.11.0"
       }
     },
     {
@@ -2709,7 +2709,7 @@
       "extra": {
         "license": "MIT",
         "language": "Fortran",
-        "latest_release": "v0.7.2"
+        "latest_release": "v0.7.3"
       }
     },
     {
@@ -3073,7 +3073,7 @@
       }
     }
   ],
-  "updated": "2026-12-26",
-  "updated_at": "2026-12-26T01:08:21Z",
-  "digest": "53f400f66668"
+  "updated": "2026-12-28",
+  "updated_at": "2026-12-28T01:02:22Z",
+  "digest": "5a5ecb58b280"
 }
